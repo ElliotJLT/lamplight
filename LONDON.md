@@ -22,43 +22,43 @@ expand borough-by-borough logic to any city if partners bite.
 
 <!-- coverage:start -->
 
-*Generated 2026-11-23 from live OSM data via Overpass.*
+*Generated 2026-11-30 from live OSM data via Overpass.*
 
 | City | Ways | Tagged `lit` | Coverage | Lamps | Verdict |
 |---|---|---|---|---|---|
-| City of London | — | — | error | — | ⚠️ Overpass returned 502 |
+| City of London | — | — | error | — | ⚠️ fetch failed |
 | Westminster | — | — | error | — | ⚠️ fetch failed |
 | Camden | — | — | error | — | ⚠️ fetch failed |
-| Islington | 6851 | 3829 | 56% | 145 | 🟡 partial |
+| Islington | — | — | error | — | ⚠️ Overpass returned 504 |
 | Hackney | — | — | error | — | ⚠️ Overpass returned 502 |
-| Tower Hamlets | 9632 | 4802 | 50% | 369 | 🟡 partial |
-| Southwark | — | — | error | — | ⚠️ fetch failed |
-| Lambeth | — | — | error | — | ⚠️ fetch failed |
+| Tower Hamlets | — | — | error | — | ⚠️ Overpass returned 504 |
+| Southwark | 4608 | 861 | 19% | 1 | 🔴 sparse |
+| Lambeth | — | — | error | — | ⚠️ Overpass returned 502 |
 | Wandsworth | — | — | error | — | ⚠️ Overpass returned 502 |
-| Hammersmith & Fulham | — | — | error | — | ⚠️ fetch failed |
+| Hammersmith & Fulham | — | — | error | — | ⚠️ Overpass returned 504 |
 | Kensington & Chelsea | — | — | error | — | ⚠️ fetch failed |
 | Brent | — | — | error | — | ⚠️ fetch failed |
-| Ealing | — | — | error | — | ⚠️ fetch failed |
+| Ealing | — | — | error | — | ⚠️ Overpass returned 502 |
 | Hounslow | — | — | error | — | ⚠️ fetch failed |
-| Richmond upon Thames | 1798 | 337 | 19% | 0 | 🔴 sparse |
-| Kingston upon Thames | 3905 | 989 | 25% | 8 | 🔴 sparse |
-| Merton | — | — | error | — | ⚠️ Overpass returned 504 |
-| Sutton | — | — | error | — | ⚠️ Overpass returned 504 |
+| Richmond upon Thames | — | — | error | — | ⚠️ fetch failed |
+| Kingston upon Thames | — | — | error | — | ⚠️ Overpass returned 504 |
+| Merton | — | — | error | — | ⚠️ fetch failed |
+| Sutton | — | — | error | — | ⚠️ fetch failed |
 | Croydon | — | — | error | — | ⚠️ fetch failed |
 | Bromley | — | — | error | — | ⚠️ fetch failed |
-| Lewisham | 3014 | 923 | 31% | 100 | 🔴 sparse |
-| Greenwich | — | — | error | — | ⚠️ fetch failed |
-| Bexley | — | — | error | — | ⚠️ Overpass returned 504 |
-| Newham | 5038 | 2234 | 44% | 86 | 🟡 partial |
+| Lewisham | — | — | error | — | ⚠️ Overpass returned 504 |
+| Greenwich | — | — | error | — | ⚠️ Overpass returned 502 |
+| Bexley | 3251 | 399 | 12% | 83 | 🔴 sparse |
+| Newham | — | — | error | — | ⚠️ Overpass returned 504 |
 | Waltham Forest | — | — | error | — | ⚠️ fetch failed |
 | Redbridge | — | — | error | — | ⚠️ fetch failed |
-| Barking & Dagenham | — | — | error | — | ⚠️ fetch failed |
-| Havering | — | — | error | — | ⚠️ fetch failed |
-| Enfield | — | — | error | — | ⚠️ fetch failed |
+| Barking & Dagenham | 2327 | 892 | 38% | 5 | 🔴 sparse |
+| Havering | 2451 | 605 | 25% | 6 | 🔴 sparse |
+| Enfield | — | — | error | — | ⚠️ Overpass returned 502 |
 | Barnet | — | — | error | — | ⚠️ fetch failed |
 | Haringey | — | — | error | — | ⚠️ fetch failed |
-| Harrow | — | — | error | — | ⚠️ fetch failed |
-| Hillingdon | — | — | error | — | ⚠️ fetch failed |
+| Harrow | 2558 | 1349 | 53% | 30 | 🟡 partial |
+| Hillingdon | 1744 | 263 | 15% | 0 | 🔴 sparse |
 
 <!-- coverage:end -->
 
