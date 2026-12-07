@@ -22,43 +22,43 @@ expand borough-by-borough logic to any city if partners bite.
 
 <!-- coverage:start -->
 
-*Generated 2026-11-30 from live OSM data via Overpass.*
+*Generated 2026-12-07 from live OSM data via Overpass.*
 
 | City | Ways | Tagged `lit` | Coverage | Lamps | Verdict |
 |---|---|---|---|---|---|
-| City of London | — | — | error | — | ⚠️ fetch failed |
-| Westminster | — | — | error | — | ⚠️ fetch failed |
-| Camden | — | — | error | — | ⚠️ fetch failed |
-| Islington | — | — | error | — | ⚠️ Overpass returned 504 |
-| Hackney | — | — | error | — | ⚠️ Overpass returned 502 |
-| Tower Hamlets | — | — | error | — | ⚠️ Overpass returned 504 |
-| Southwark | 4608 | 861 | 19% | 1 | 🔴 sparse |
-| Lambeth | — | — | error | — | ⚠️ Overpass returned 502 |
-| Wandsworth | — | — | error | — | ⚠️ Overpass returned 502 |
-| Hammersmith & Fulham | — | — | error | — | ⚠️ Overpass returned 504 |
-| Kensington & Chelsea | — | — | error | — | ⚠️ fetch failed |
-| Brent | — | — | error | — | ⚠️ fetch failed |
-| Ealing | — | — | error | — | ⚠️ Overpass returned 502 |
-| Hounslow | — | — | error | — | ⚠️ fetch failed |
-| Richmond upon Thames | — | — | error | — | ⚠️ fetch failed |
-| Kingston upon Thames | — | — | error | — | ⚠️ Overpass returned 504 |
-| Merton | — | — | error | — | ⚠️ fetch failed |
-| Sutton | — | — | error | — | ⚠️ fetch failed |
-| Croydon | — | — | error | — | ⚠️ fetch failed |
-| Bromley | — | — | error | — | ⚠️ fetch failed |
-| Lewisham | — | — | error | — | ⚠️ Overpass returned 504 |
-| Greenwich | — | — | error | — | ⚠️ Overpass returned 502 |
-| Bexley | 3251 | 399 | 12% | 83 | 🔴 sparse |
-| Newham | — | — | error | — | ⚠️ Overpass returned 504 |
-| Waltham Forest | — | — | error | — | ⚠️ fetch failed |
-| Redbridge | — | — | error | — | ⚠️ fetch failed |
-| Barking & Dagenham | 2327 | 892 | 38% | 5 | 🔴 sparse |
-| Havering | 2451 | 605 | 25% | 6 | 🔴 sparse |
-| Enfield | — | — | error | — | ⚠️ Overpass returned 502 |
-| Barnet | — | — | error | — | ⚠️ fetch failed |
-| Haringey | — | — | error | — | ⚠️ fetch failed |
-| Harrow | 2558 | 1349 | 53% | 30 | 🟡 partial |
-| Hillingdon | 1744 | 263 | 15% | 0 | 🔴 sparse |
+| City of London | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Westminster | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Camden | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Islington | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Hackney | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Tower Hamlets | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Southwark | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Lambeth | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Wandsworth | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Hammersmith & Fulham | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Kensington & Chelsea | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Brent | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Ealing | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Hounslow | 2533 | 582 | 23% | 40 | 🔴 sparse |
+| Richmond upon Thames | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Kingston upon Thames | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Merton | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Sutton | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Croydon | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Bromley | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Lewisham | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Greenwich | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Bexley | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Newham | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Waltham Forest | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Redbridge | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Barking & Dagenham | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Havering | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Enfield | 2778 | 1105 | 40% | 123 | 🟡 partial |
+| Barnet | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Haringey | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Harrow | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
+| Hillingdon | — | — | error | — | ⚠️ Unexpected token '<', "<?xml vers"... is not valid JSON |
 
 <!-- coverage:end -->
 
